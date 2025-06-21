@@ -17,3 +17,8 @@ Each feature can be toggled via a series of variables:
 ## Code/Syntax Colour Matching
 When enabled, the code displayed on the ```codeTextPanel()``` will be displayed in colours matching the colours of the blocks they relate to. For example, ```print``` will display as orange, to match the orange blocks, instead of the standard blue colour it would appear in. Additionally, variable names would display blue, in accordance with the colour of variable blocks, as opposed to the standard red.
 ![image](https://github.com/user-attachments/assets/f92427dc-1520-4de9-b0f5-8a04877e5f82)
+
+## More Detailed Error Messages
+When enabled, error messages sent by the compiler will be shown in a more detailed, and more human readable fashion. In practice, these more readable error messages could be created dynamically, or a bank of readable messages could be produced for each error type and scenario. In this prototype, only 5 of these error messages will be created (1 per task), and these readable error messages will only appear when the user reaches a designated place in the task. If the user attempts to run the code, or reaches an unexpected error, earlier in the task, then the standard output will be shown.
+![image](https://github.com/user-attachments/assets/2d0d89e4-dc42-4bde-a95a-34b942e919ad)
+
