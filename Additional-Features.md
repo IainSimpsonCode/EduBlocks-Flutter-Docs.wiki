@@ -1,0 +1,15 @@
+# Additional Features
+The EduBlocks-Flutter app has 5 additional features used for the research project:
+- Code/Syntax Colour Matching
+- More Detailed Error Messages
+- Highlight Blocks Causing Errors (Greyscale)
+- Highlight Blocks Causing Errors (Red Outline)
+- Line Numbering
+
+There are a further 2 additional features that are used to facilitate the research, however are not measured by, nor are the focus of, the research:
+- Login Screen: Users are prompted to login to the app using a 4 digit ID number. This allows the researcher to track the progress of individual users across multiple tasks.
+- Production Mode: When production mode is enabled, the app is presented in the view for the end-user. When disabled, the app has a number of developer-only features, such as a grid on-screen to help align blocks and measure their positions.
+
+## Toggling Features
+Each feature can be toggled via a series of variables:
+![image](https://github.com/user-attachments/assets/d9a8ab36-4802-4670-9fb7-67fa4fd69c65)
