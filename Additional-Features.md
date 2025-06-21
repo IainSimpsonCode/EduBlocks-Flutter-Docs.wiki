@@ -1,6 +1,6 @@
 # Additional Features
 The EduBlocks-Flutter app has 5 additional features used for the research project:
-- [Code/Syntax Colour Matching](https://github.com/IainSimpsonCode/EduBlocks-Flutter-Docs/wiki/Additional-Feature#codesyntax-colour-matching)
+- [Code/Syntax Colour Matching](https://github.com/IainSimpsonCode/EduBlocks-Flutter-Docs/wiki/Additional-Features#codesyntax-colour-matching)
 - More Detailed Error Messages
 - Highlight Blocks Causing Errors (Greyscale)
 - Highlight Blocks Causing Errors (Red Outline)
