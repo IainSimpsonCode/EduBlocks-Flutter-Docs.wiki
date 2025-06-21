@@ -1,6 +1,6 @@
 # Additional Features
 The EduBlocks-Flutter app has 5 additional features used for the research project:
-- Code/Syntax Colour Matching
+- [Code/Syntax Colour Matching](https://github.com/IainSimpsonCode/EduBlocks-Flutter-Docs/wiki/Additional-Feature#codesyntax-colour-matching)
 - More Detailed Error Messages
 - Highlight Blocks Causing Errors (Greyscale)
 - Highlight Blocks Causing Errors (Red Outline)
@@ -13,3 +13,7 @@ There are a further 2 additional features that are used to facilitate the resear
 ## Toggling Features
 Each feature can be toggled via a series of variables:
 ![image](https://github.com/user-attachments/assets/d9a8ab36-4802-4670-9fb7-67fa4fd69c65)
+
+## Code/Syntax Colour Matching
+When enabled, the code displayed on the ```codeTextPanel()``` will be displayed in colours matching the colours of the blocks they relate to. For example, ```print``` will display as orange, to match the orange blocks, instead of the standard blue colour it would appear in. Additionally, variable names would display blue, in accordance with the colour of variable blocks, as opposed to the standard red.
+![image](https://github.com/user-attachments/assets/f92427dc-1520-4de9-b0f5-8a04877e5f82)
